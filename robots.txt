@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhammadbilal.performancemarketer.workers.dev/sitemap.xml
