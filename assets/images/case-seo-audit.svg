@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-label="Technical & On-Page SEO">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#111b33"/>
+    </linearGradient>
+    <linearGradient id="g0" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="380" rx="16" fill="url(#bg)"/>
+  <rect width="640" height="380" rx="16" fill="url(#glow)"/>
+  <rect x="1" y="1" width="638" height="378" rx="15" fill="none" stroke="rgba(148,163,184,0.18)" stroke-width="2"/>
+  <rect x="36" y="32" width="168" height="28" rx="14" fill="rgba(56,189,248,0.12)" stroke="#a855f7" stroke-opacity="0.45"/>
+  <text x="120" y="51" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#a855f7">SEO EXPERIENCE</text>
+  <text x="36" y="96" font-family="system-ui,sans-serif" font-size="28" font-weight="800" fill="#f8fafc">Technical & On-Page SEO</text>
+  <text x="36" y="128" font-family="system-ui,sans-serif" font-size="15" fill="#94a3b8">Crawlability, Metadata, Schema & Internal Linking</text>
+  <rect x="36" y="160" width="568" height="196" rx="14" fill="rgba(7,11,20,0.65)" stroke="rgba(148,163,184,0.14)"/>
+  <text x="58" y="190" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#64748b">AUDIT CHECKLIST  •  ILLUSTRATIVE WORKFLOW</text>
+  <rect x="64" y="278" width="88" height="50" rx="8" fill="url(#g0)" opacity="0.92"/><text x="108.0" y="350" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#94a3b8">Crawl</text><rect x="172" y="258" width="88" height="70" rx="8" fill="url(#g1)" opacity="0.92"/><text x="216.0" y="350" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#94a3b8">Index</text><rect x="280" y="245" width="88" height="83" rx="8" fill="url(#g0)" opacity="0.92"/><text x="324.0" y="350" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#94a3b8">On-Page</text><rect x="388" y="236" width="88" height="92" rx="8" fill="url(#g1)" opacity="0.92"/><text x="432.0" y="350" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#94a3b8">Schema</text><rect x="496" y="227" width="88" height="101" rx="8" fill="url(#g0)" opacity="0.92"/><text x="540.0" y="350" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#94a3b8">Links</text>
+</svg>
