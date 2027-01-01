@@ -13,15 +13,44 @@
   const path = window.location.pathname;
   document.querySelectorAll(".nav-links a[href]").forEach((link) => {
     const href = link.getAttribute("href");
-    if (href === "/" && path === "/") {
+    if (href === "/" && (path === "/" || path === "/index.html")) {
       link.classList.add("active");
     } else if (href !== "/" && path.startsWith(href)) {
       link.classList.add("active");
     }
   });
 
-  // Scroll-triggered reveal animations
+  // Subtle rotating text in Hero section (respects prefers-reduced-motion)
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const rotatorEl = document.getElementById("hero-rotator-text");
+  if (rotatorEl) {
+    const phrases = [
+      "SEO & Organic Growth",
+      "Meta Ads Campaign Planning",
+      "GA4 & GTM Tracking",
+      "Conversion Measurement & Reporting",
+      "Data-Driven Marketing Decisions"
+    ];
+    let index = 0;
+    if (!prefersReduced) {
+      setInterval(() => {
+        rotatorEl.classList.add("is-exit");
+        setTimeout(() => {
+          index = (index + 1) % phrases.length;
+          rotatorEl.textContent = phrases[index];
+          rotatorEl.classList.remove("is-exit");
+          rotatorEl.classList.add("is-enter");
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              rotatorEl.classList.remove("is-enter");
+            });
+          });
+        }, 420);
+      }, 3400);
+    }
+  }
+
+  // Scroll-triggered reveal animations
   if (!prefersReduced && "IntersectionObserver" in window) {
     const items = document.querySelectorAll(".reveal");
     const observer = new IntersectionObserver(
@@ -33,7 +62,7 @@
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.08 }
     );
     items.forEach((el) => {
       el.classList.add("will-animate");
